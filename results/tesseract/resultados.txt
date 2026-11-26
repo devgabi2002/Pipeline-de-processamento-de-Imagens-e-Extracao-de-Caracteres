@@ -1,0 +1,25 @@
+# resultados tesseract
+# imagem | placa | texto | texto_bruto | confianca | tecnica
+
+1.JPG | principal | IFA1T95 | IFAIT9S | 0.58 | otsu
+2.JPG | principal | NEV1C65 | NEVICGS | 0.69 | normalizado
+2.JPG | placa_2 | TAD0P66 | TADUP66 | 0.74 | normalizado
+3.JPG | principal | YZZ2Z18 | IYZ22Z18 | 0.34 | otsu
+4.JPG | principal | QOW0N67 | QOWONG7E | 0.00 | original
+5.JPG | principal | USQ6T32 | USQGT32 | 0.51 | morfologico
+6.JPG | principal | TYL3X75 | TYL3X75 | 0.00 | original
+7.JPG | principal | GXQ2J95 | GXQ2J95 | 0.85 | otsu
+8.JPG | principal | XHY6U29 | XHY6U29 | 0.89 | normalizado
+9.JPG | principal | AOA4J16 | AOA4J16 | 0.68 | morfologico
+10.JPG | principal | PDU7G22 | PDU7G22 | 0.36 | original
+11.JPG | principal | MNL5U98 | MNLSU98 | 0.88 | morfologico
+12.JPG | principal | JET7G88 | JET7G88 | 0.69 | morfologico
+13.JPG | principal | ABP8Q89 | ABP8Q89 | 0.89 | otsu
+14.JPG | principal | PHI8H00 | PHI8HOO | 0.54 | otsu
+15.JPG | principal | THY7E19 | THY7E19 | 0.70 | normalizado
+16.JPG | principal | UHK5O55 | UHK5055 | 0.84 | morfologico
+17.JPG | principal | NZQ3M77 | NZQ3M77 | 0.60 | otsu
+18.JPG | principal | XDA5E50 | XDA5E5O | 0.23 | normalizado
+19.JPG | principal | ESI4I93 | ESI4193 | 0.79 | adaptativo
+19.JPG | placa_2 | JPQ8C66 | JPQ8C66 | 0.64 | morfologico
+20.JPG | principal | TGG1D44 | TGGID44 | 0.62 | normalizado

@@ -1,0 +1,25 @@
+# resultados easyocr
+# imagem | placa | texto | texto_bruto | confianca | tecnica
+
+1.JPG | principal | IFA1T95 | IFA1T95 | 0.87 | adaptativo
+2.JPG | principal | NEV1C08 | NEVICO8 | 0.94 | adaptativo
+2.JPG | placa_2 | TAD0P66 | TADOP66 | 0.99 | clahe
+3.JPG | principal | IYZ2Z18 | IYZ2Z18 | 0.90 | cinza
+4.JPG | principal | QOW9N47 | QOW9N47 | 0.73 | normalizado
+5.JPG | principal | USQ0T32 | USQOT32 | 0.95 | morfologico
+6.JPG | principal | TVL3X75 | TVL3X75 | 0.80 | adaptativo
+7.JPG | principal | GXQ2J95 | GXQ2J95 | 1.00 | otsu
+8.JPG | principal | XHY6U29 | XHY6U29 | 0.82 | morfologico
+9.JPG | principal | AOA4J16 | A0A4J16 | 0.93 | otsu
+10.JPG | principal | PDU7G22 | PDU7622 | 0.84 | normalizado
+11.JPG | principal | MNL3U98 | MNL3U98 | 0.94 | otsu
+12.JPG | principal | JET7G88 | JET7G88 | 0.99 | adaptativo
+13.JPG | principal | ABP8Q89 | ABP8Q89 | 1.00 | morfologico
+14.JPG | principal | PHI8H00 | PHI8HOO | 0.80 | clahe
+15.JPG | principal | THY2E19 | THYZE19 | 0.98 | morfologico
+16.JPG | principal | UHK5O55 | UHK5055 | 0.94 | normalizado
+17.JPG | principal | NZQ3M27 | NZQ3MZ7 | 0.98 | otsu
+18.JPG | principal | XDA5E50 | XDASE5O | 0.67 | original
+19.JPG | principal | ESI1I93 | ESILI93 | 0.96 | adaptativo
+19.JPG | placa_2 | JPQ8C66 | JPQ8C66 | 0.99 | normalizado
+20.JPG | principal | TGG1D41 | TGG1D4L | 0.70 | otsu

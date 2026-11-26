@@ -1,0 +1,13 @@
+# metricas easyocr (20 imagens, placa principal)
+
+tecnica         placa bruto  placa corr  char bruto  char corr
+original                35%         55%       83.6%      90.0%
+cinza                   35%         55%       83.6%      90.0%
+clahe                   30%         60%       81.4%      90.7%
+normalizado             50%         80%       87.9%      96.4%
+otsu                    30%         60%       84.3%      92.9%
+adaptativo              30%         60%       82.1%      92.1%
+morfologico             45%         75%       88.6%      95.7%
+final                   40%         75%       89.3%      96.4%
+
+tempo de ocr: 57.83 s (375.5 ms por imagem)
